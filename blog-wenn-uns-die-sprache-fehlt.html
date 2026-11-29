@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <link rel="icon" type="image/webp" href="Image/icon-vjp.webp">
+  <link rel="apple-touch-icon" href="Image/icon-vjp.webp">
+  <meta name="theme-color" content="#3d2b4e">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenn uns die Sprache fehlt – über Reptilien, Verblendung und die astrale Zeitqualität – Verena Johanna Polzhofer</title>
+  <meta name="description" content="Viele Menschen spüren, dass etwas nicht stimmt – doch ihnen fehlt die Sprache dafür. Auftakt zur Reihe über die astrale Verblendung und die astrale Zeitqualität.">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=Lexend:wght@200;300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style>
+    /* ══════════════════════════════════════════════
+       BLOG-ARTIKEL – alle Klassen mit Präfix vj-
+       ══════════════════════════════════════════════ */
+
+    /* ── KOPFBEREICH ── */
+    .vj-post-header {
+      background: var(--purple-dark);
+      padding: 140px 24px 150px;
+      text-align: center;
+    }
+    .vj-post-eyebrow {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+      margin-bottom: 20px;
+    }
+    .vj-post-header h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      color: #ffffff;
+      max-width: 820px;
+      margin: 0 auto 22px;
+    }
+    .vj-post-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(20px, 2.4vw, 26px);
+      line-height: 1.45;
+      color: rgba(255,255,255,0.78);
+      max-width: 640px;
+      margin: 0 auto 32px;
+    }
+    a.vj-post-eyebrow:hover { color: #ffffff; }
+    .vj-post-back {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--purple-mid);
+    }
+    .vj-post-back:hover { color: var(--accent); }
+    .vj-post-meta {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.5);
+    }
+    .vj-post-meta span + span::before { content: "·"; margin: 0 10px; }
+
+    /* ── TITELBILD (ragt in den Kopfbereich) ── */
+    .vj-post-cover {
+      max-width: 960px;
+      margin: -100px auto 0;
+      padding: 0 24px;
+    }
+    .vj-post-cover img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 6px;
+      box-shadow: 0 24px 60px rgba(44,43,63,0.22);
+    }
+
+    /* ── ARTIKELTEXT ── */
+    .vj-post {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px 40px;
+    }
+    .vj-post p {
+      font-size: 18px;
+      line-height: 1.85;
+      color: var(--ink);
+      margin-bottom: 26px;
+    }
+    .vj-post .vj-lead {
+      font-size: 21px;
+      line-height: 1.75;
+    }
+    .vj-post .vj-lead::first-letter {
+      float: left;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 84px;
+      line-height: 0.8;
+      padding: 8px 12px 0 0;
+      color: var(--accent);
+    }
+    .vj-post h2 {
+      font-size: clamp(28px, 3.4vw, 36px);
+      margin: 64px 0 22px;
+    }
+    .vj-post h2::before {
+      content: "";
+      display: block;
+      width: 40px;
+      height: 2px;
+      background: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    /* ── BILDER IM TEXT ── */
+    .vj-figure { margin: 44px 0; }
+    .vj-figure img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    .vj-figure--narrow img { max-width: 420px; margin: 0 auto; }
+    .vj-figure--square img { max-width: 520px; margin: 0 auto; }
+    .vj-figure figcaption {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    /* ── LIVESENDUNG ZUM ARTIKEL ── */
+    .vj-live {
+      background: var(--purple-dark);
+      border-radius: 6px;
+      padding: 30px 32px 28px;
+      margin: 8px 0 48px;
+      color: #ffffff;
+    }
+    .vj-live-eyebrow {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+      margin-bottom: 10px;
+    }
+    .vj-post .vj-live-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      line-height: 1.3;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .vj-post .vj-live-text {
+      font-size: 15px;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 20px;
+    }
+    .vj-live audio {
+      width: 100%;
+      display: block;
+      margin-bottom: 18px;
+    }
+    .vj-live-links a {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+      margin-right: 22px;
+    }
+    .vj-live-links a:hover { color: #ffffff; }
+
+    /* ── HERVORGEHOBENES ZITAT ── */
+    .vj-pullquote {
+      margin: 48px 0;
+      padding: 8px 0 8px 28px;
+      border-left: 3px solid var(--rose);
+    }
+    .vj-pullquote p {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(26px, 3.2vw, 32px);
+      line-height: 1.35;
+      color: var(--purple-dark);
+      margin: 0;
+    }
+
+    /* ── ABSCHLUSSFRAGE ── */
+    .vj-question {
+      background: var(--rose-bg);
+      border-radius: 6px;
+      padding: 40px 36px;
+      margin: 56px 0 24px;
+      text-align: center;
+    }
+    .vj-question span {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .vj-question p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(24px, 3vw, 30px);
+      line-height: 1.4;
+      color: var(--purple-dark);
+      margin: 0;
+    }
+
+    /* ── AUTORINNEN-KASTEN ── */
+    .vj-author {
+      max-width: 680px;
+      margin: 0 auto 96px;
+      padding: 32px 24px 0;
+      border-top: 1px solid var(--ink-border);
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+    .vj-author img {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      flex-shrink: 0;
+    }
+    .vj-author-name {
+      font-weight: 500;
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+    .vj-author p {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--ink-mid);
+      margin-bottom: 12px;
+    }
+    .vj-author-links a {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-right: 20px;
+    }
+    .vj-author-links a:hover { text-decoration: underline; }
+
+    /* ── HANDY ── */
+    @media (max-width: 600px) {
+      .vj-post-header { padding: 110px 20px 110px; }
+      .vj-post-cover { margin-top: -70px; padding: 0 16px; }
+      .vj-post { padding: 48px 20px 32px; }
+      .vj-post p { font-size: 17px; }
+      .vj-post .vj-lead { font-size: 19px; }
+      .vj-question { padding: 32px 22px; }
+      .vj-live { padding: 26px 20px 24px; }
+      .vj-author { flex-direction: column; text-align: center; padding: 32px 20px 0; }
+    }
+
+    /* ── NUMMERIERTE LISTEN IM TEXT ── */
+    .vj-post .vj-list {
+      margin: 0 0 30px 24px;
+      padding: 0;
+    }
+    .vj-post .vj-list li {
+      font-size: 18px;
+      line-height: 1.75;
+      color: var(--ink);
+      margin-bottom: 12px;
+      padding-left: 6px;
+    }
+    .vj-post .vj-list li::marker {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      color: var(--accent);
+    }
+
+    /* ── ZUSAMMENFASSUNG ── */
+    .vj-takeaway {
+      background: var(--rose-bg);
+      border-radius: 6px;
+      padding: 36px 36px 22px;
+      margin: 56px 0 32px;
+    }
+    .vj-takeaway span {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+    .vj-takeaway ul { margin: 0; padding-left: 20px; list-style: disc; }
+    .vj-takeaway li::marker { color: var(--accent); }
+    .vj-takeaway li {
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--purple-dark);
+      margin-bottom: 14px;
+    }
+    .vj-post .vj-takeaway-text {
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--purple-dark);
+      margin-bottom: 14px;
+    }
+    .vj-takeaway-text a { color: var(--accent); text-decoration: underline; }
+    .vj-post .vj-list strong { font-weight: 600; }
+    @media (max-width: 600px) {
+      .vj-takeaway { padding: 30px 22px 16px; }
+      .vj-post .vj-list li { font-size: 17px; }
+    }
+
+    /* ── BOX: GEFÜHRTE MEDITATION IN DIE STILLE ── */
+    .vj-medbox {
+      position: relative;
+      overflow: hidden;
+      background: var(--purple-dark);
+      border-radius: 10px;
+      padding: 48px 40px 44px;
+      margin: 56px 0 32px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(44,43,63,0.25);
+    }
+    .vj-medbox::before {
+      content: "";
+      position: absolute;
+      top: -120px; left: 50%;
+      width: 420px; height: 420px;
+      transform: translateX(-50%);
+      background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0) 65%);
+      pointer-events: none;
+    }
+    .vj-medbox > * { position: relative; }
+    .vj-medbox-eyebrow {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+      margin-bottom: 14px;
+    }
+    .vj-post .vj-medbox-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(30px, 4vw, 40px);
+      line-height: 1.2;
+      color: #ffffff;
+      margin: 0 0 24px;
+    }
+    .vj-medbox-days {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+    .vj-medbox-days span {
+      font-family: var(--font-ui);
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ffffff;
+      border: 1px solid var(--rose-light);
+      border-radius: 40px;
+      padding: 8px 18px;
+    }
+    .vj-medbox-times {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .vj-medbox-time {
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 22px 12px 18px;
+    }
+    .vj-post .vj-medbox-clock {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(44px, 6vw, 58px);
+      line-height: 1;
+      color: #ffffff;
+      margin: 0 0 8px;
+    }
+    .vj-post .vj-medbox-label {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose-light);
+      margin: 0;
+    }
+    .vj-post .vj-medbox-note {
+      font-size: 15px;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.7);
+      margin: 0 0 28px;
+    }
+    .vj-medbox-btn {
+      display: inline-block;
+      background: var(--rose-light);
+      color: var(--purple-dark);
+      font-family: var(--font-ui);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 18px 34px;
+      border-radius: 40px;
+      transition: background 0.25s, color 0.25s, transform 0.25s;
+    }
+    .vj-medbox-btn:hover {
+      background: #ffffff;
+      color: var(--purple-dark);
+      transform: translateY(-2px);
+    }
+    @media (max-width: 600px) {
+      .vj-medbox { padding: 38px 20px 34px; }
+      .vj-medbox-times { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══ -->
+  <div id="nav-placeholder" data-component="nav" data-page="blog" data-solid="true"></div>
+
+  <!-- ══ KOPFBEREICH ══ -->
+  <header class="vj-post-header">
+    <a href="blog.html" class="vj-post-eyebrow">← Blog · Die astrale Zeitqualität</a>
+    <h1>Wenn uns die Sprache fehlt – über Reptilien, Verblendung und die astrale Zeitqualität</h1>
+    <p class="vj-post-sub">Auftakt zur Reihe über die astrale Verblendung</p>
+    <div class="vj-post-meta">
+      <span>6 Minuten Lesezeit</span>
+    </div>
+  </header>
+
+  <!-- TITELBILD – Datei hier austauschen -->
+  <div class="vj-post-cover">
+    <img src="Image/astral02.webp" alt="Meditierende Frau, umgeben von leuchtenden Regenbogenfarben">
+  </div>
+
+  <!-- ══ ARTIKEL ══ -->
+  <article class="vj-post">
+
+    <p class="vj-lead">Wer die Konflikte unserer Zeit verfolgt, bemerkt etwas Ungewöhnliches. Wir streiten uns nicht mehr nur darüber, wie man die Wirklichkeit deutet, sondern über die Wirklichkeit selbst. Mit Wirklichkeit meine ich die physische Ebene: die Erde, die Bäume, die Berge und Meere, deinen Körper, das gesamte Universum. Dazu gehören aber auch Dinge, die man nicht anfassen kann und die trotzdem eindeutig existieren, etwa ein Staat. Und genau da beginnt es bereits. Es gibt Menschen, die sagen, Österreich als Staat existiere gar nicht – oder andere Dinge, die offensichtlich da sind und unser Leben prägen.</p>
+
+    <p>Vereinfacht ausgedrückt streiten wir darüber, ob dieser Baum dort drüben existiert oder nicht. Das finde ich bemerkenswert, und ich glaube, es ist eines der großen Probleme unserer Zeit. Eine fertige Erklärung dafür habe ich noch nicht. Die kommenden Monate sollen deshalb nicht nur dazu dienen, über die astrale Zeitqualität zu sprechen, sondern auch dazu, selbst eine Sprache für das zu finden, was ich wahrnehme.</p>
+
+    <!-- LIVESENDUNG, aus der dieser Artikel stammt – Datum, Text und MP3-Adresse hier ändern -->
+    <div class="vj-live">
+      <span class="vj-live-eyebrow">Zum Nachhören auf Sinnfunk</span>
+      <p class="vj-live-title">Livesendung vom Sonntag, 29. November 2026, 10 Uhr</p>
+      <p class="vj-live-text">Aus dieser Sendung ist der Artikel entstanden.</p>
+      <audio controls preload="none" src="https://sinnfunk.b-cdn.net/sinnfunker/cefd74f8-6547-4d8d-8529-7b45bb5078fd/episodes/1795948738683_1_Sendung_zum_neuen_Thema_Die_astrale_Zeitqualit%C3%A4t.mp3"></audio>
+      <div class="vj-live-links">
+        <a href="https://sinnfunk.live/" target="_blank" rel="noopener">Sinnfunk live hören →</a>
+        <a href="https://sinnfunk.b-cdn.net/sinnfunker/cefd74f8-6547-4d8d-8529-7b45bb5078fd/episodes/1795948738683_1_Sendung_zum_neuen_Thema_Die_astrale_Zeitqualit%C3%A4t.mp3" download>Sendung herunterladen</a>
+      </div>
+    </div>
+
+    <h2>Ein guter Instinkt ohne Worte</h2>
+
+    <p>Warum Sprache? Eine Beobachtung, die mich seit Jahren begleitet, ist folgende: Viele Menschen haben einen sehr guten Instinkt dafür, dass etwas nicht stimmt. Was ihnen fehlt, sind die Worte, um es zu benennen.</p>
+
+    <p>Zum ersten Mal ist mir das Anfang der 2000er-Jahre in London begegnet, wo ich damals lebte. Ein junger Engländer aus der Arbeiterklasse erklärte mir, die Familien Bush und Clinton seien in Wahrheit Reptilien. Ich war Anfang zwanzig, interessierte mich kaum für Politik und fand das eher amüsant. Doch dieses Bild ist mir danach immer wieder begegnet, auch in der Esoterik, wo die Vorstellung, manche Menschen seien eigentlich Reptilien, recht verbreitet ist. Ich wusste nie so recht, was ich damit anfangen sollte und was damit eigentlich gemeint ist.</p>
+
+    <p>Heute verstehe ich es so: Menschen sprechen von Reptilien, weil ihnen eine andere Sprache fehlt.</p>
+
+    <h2>Was das Reptil eigentlich ausdrückt</h2>
+
+    <p>Um das zu verstehen, lohnt es sich, den Zeitpunkt dieses Gesprächs genauer anzusehen. England trat damals an der Seite der USA in den Irakkrieg ein, begründet mit Massenvernichtungswaffen. Jeder, mit dem ich damals sprach, wusste, dass es diese Waffen nicht gab. Niemand hielt Saddam Hussein für einen guten Staatsführer, niemand glaubte, die Menschen im Irak seien glücklich. Darum ging es aber auch nicht. Die Bürger Englands empfanden das Vorgehen ihrer Regierung als tiefen Bruch mit den Werten der westlichen Welt. Sie fühlten sich beinahe vergewaltigt, als ihr Militär und ihre Steuergelder für diesen Krieg verwendet wurden.</p>
+
+    <p>Ich glaube, dass heute nur wenige ermessen können, was das für ein Bruch in der Psyche der Menschen war. Eine klare, zusammenhängende Erklärung dafür, warum die Machthaber des eigenen demokratischen Landes so handeln, gab es nicht. Und in diese Lücke trat das Bild des Reptils.</p>
+
+    <p>Denn was ist ein Reptil? Zunächst einmal ein Lebewesen, das jedoch dem Menschen nicht fremder sein könnte.</p>
+
+    <p>Zu Hunden und Katzen haben wir eine Verbindung, weil wir uns als Lebensformen ähneln. Reptilien sind uns fern. Sie sind kaltblütig, und viele Menschen reagieren auf sie mit einer körperlichen, instinktiven Ablehnung: Bei dir muss ich aufpassen. Bei dir stimmt etwas nicht.</p>
+
+    <p>Bis zu einem gewissen Grad erklärt dieses Bild, was die Menschen gespürt haben. Ihr Instinkt war richtig. Nur die Sprache dafür stammte von einem Ort, an den sie nicht gehört.</p>
+
+    <h2>Die Astralebene als Ersatzsprache</h2>
+
+    <p>Und damit sind wir bei der Astralebene. Die Astralebene ist in der Esoterik die Ebene der Träume, der Fantasie, der Mythen und Sagen. Und hier mache ich mich in der spirituellen Szene vermutlich etwas unbeliebt: Auch die Engel existieren auf dieser Ebene. Sie leben nicht auf höheren Ebenen, sondern sind aus meiner Sicht eine Ausgeburt der menschlichen Fantasie.</p>
+
+    <figure class="vj-figure vj-figure--narrow">
+      <img src="Image/astral01.webp" alt="Gestalt in gelbem Pullover, umhüllt von farbigen, leuchtenden Nebelschwaden">
+    </figure>
+
+    <p>Fehlt eine geerdete, vielschichtige Sprache, eine Sprache, die klar eingrenzen kann, was man intuitiv spürt oder im Alltag beobachtet, dann flieht der Mensch gern auf die Astralebene und holt sich dort seine Bilder. Gewöhnlich würde man solche Bilder nicht besonders ernst nehmen. Die meisten Menschen wüssten, dass hier keine echten Reptilien gemeint sind. Doch in der astralen Zeitqualität, in der wir gerade leben, fühlen sich diese Bilder wirklich an.</p>
+
+    <p>Ich sehe deshalb zwei große Probleme. Das erste: Wir suchen unsere Sprache auf der Astralebene, in der Welt der Mythen und der Fantasie. Das zweite: Die Astralebene wirkt zurzeit stärker auf uns ein, als sie es gewöhnlich tun würde. Beidem möchte ich in den kommenden Monaten nachgehen.</p>
+
+    <h2>Wer gibt einer Zeit ihre Sprache?</h2>
+
+    <p>Sprache entsteht nicht von selbst. Damit sie geformt werden und sich durchsetzen kann, braucht es meist mehr als eine Person, und diese Personen müssen viel Zeit in diese Arbeit stecken können.</p>
+
+    <p>Man mag über Karl Marx denken, was man möchte. Doch er hat den Veränderungen, die mit der Industrialisierung kamen, eine Sprache gegeben. Er war nicht der Erste, der darüber schrieb, und er hat aus einem sehr bestimmten Blickwinkel geschrieben. Aber er hat Begriffe geformt und gefestigt, die wir bis heute verwenden, auch weit außerhalb der Volkswirtschaft. Diese Leistung wird gern unterschätzt.</p>
+
+    <p>Etwas Ähnliches ist in der Esoterik geschehen. Die moderne westliche Spiritualität ruht auf zwei großen Strömen: der indischen Spiritualität, aus der Begriffe wie Karma und Wiedergeburt stammen, und einer Weiterentwicklung des Christentums, in der viel Spiritismus mitschwang und in der bis heute mit Engeln kommuniziert wird. Verbunden haben diese beiden Ströme die Theosophen im 19. Jahrhundert, zur Zeit der engen kolonialen Verflechtung zwischen England und Indien. Sie haben diese Verbindung nicht erzeugt. Sie haben beobachtet, was geschah, und dem eine Sprache gegeben.</p>
+
+    <p>Sprache geben heißt also nicht immer, neue Begriffe zu erfinden. Oft heißt es, Begriffe, die bereits in der Welt sind, so zusammenzufassen, dass sie erklären, was sich gerade verändert.</p>
+
+    <h2>Warum die Sprache heute fehlt</h2>
+
+    <p>Wenn es also früher gelungen ist, großen Veränderungen eine Sprache zu geben, warum gelingt es heute nicht? Meine Vermutung ist, dass die Aufgabe, Sprache zu bewahren und zu verbreiten, vor allem beim Bürgertum liegt. Die meisten Bücher, Filme und Kunstwerke entstehen dort. Doch das Bürgertum hat aus mehreren Gründen Schwierigkeiten, unserer Zeit eine Sprache zu geben.</p>
+
+    <ol class="vj-list">
+      <li>Es profitiert vom bestehenden System und hat wenig Interesse daran, es allzu genau zu betrachten.</li>
+      <li>Es sitzt außerdem selbst mitten darin, wie ein Fisch im Wasser, der das Wasser nicht beschreiben kann.</li>
+      <li>Großen Teilen des Bürgertums fehlt eine kognitive Tiefe, die benötigt wird, um dem, was beobachtet werden kann, Sprache zu geben.</li>
+    </ol>
+
+    <p>Dabei gäbe es viel zu benennen. Von außen betrachtet leben wir in der schönsten aller Welten. Unsere Kühlschränke sind voll, unsere Kleiderschränke ebenso. Und trotzdem macht uns diese Welt sehr unglücklich, ohne dass wir genau sagen könnten, warum.</p>
+
+    <p>Ich glaube, ein Grund ist eine Brutalität, die wir nicht als solche erkennen, weil sie nicht mit Fäusten zuschlägt. Sie ist subtil. Sie zeigt sich in Ausgrenzung, in Vereinsamung, im Gefühl der Bedeutungslosigkeit, in der Unfähigkeit, Gemeinschaft und Beziehungen zu formen.</p>
+
+    <p>Zusätzlich erleben wir gerade einen Zusammenbruch der politischen, sozialen und wirtschaftlichen Systeme, die uns seit Jahrzehnten, in einigen Fällen seit Jahrhunderten begleiten. Und keiner kann so richtig sagen, weshalb diese Systeme in dieser Schnelle zusammenbrechen.</p>
+
+    <h2>Was das für die kommenden Monate bedeutet</h2>
+
+    <p>Viele Menschen spüren sehr genau, dass in unserer Welt etwas nicht stimmt. Was ihnen fehlt, ist eine geerdete Sprache dafür. In diese Lücke treten Bilder von der Astralebene, wie das Bild der Reptilien, und in der astralen Zeitqualität, in der wir leben, fühlen sie sich wirklich an.</p>
+
+    <p>Eine bessere Sprache zu finden und zugleich durch die Stille Abstand von der Astralebene zu gewinnen, darum wird es in den nächsten Monaten gehen.</p>
+
+    <figure class="vj-figure">
+      <img src="Image/astral03.webp" alt="Gemalte Frau, die still meditiert, unter einer großen, warmen Sonne">
+    </figure>
+
+    <p>Mein Versuch, Worte zu finden, um zu beschreiben, was gerade passiert, wird zum einen durch die geführten Meditationen stattfinden. Bei diesen geführten Meditationen geht es darum, auf einer höheren Ebene in die Stille zu gehen – Abstand von der Welt zu nehmen, in der wir alle leben. Als Weiteres werde ich auf Texte zur Astralwelt näher eingehen, die bereits existieren. Als Letztes werde ich durch Gespräche mit dir versuchen, irgendwo eine Erklärung zu finden zwischen „Reptilien kontrollieren uns“ und „Die Unruhe im Land ist vorübergehend“.</p>
+
+    <!-- HINWEIS AUF SINNFUNK -->
+    <div class="vj-takeaway">
+      <span>Mehr auf Sinnfunk</span>
+      <p class="vj-takeaway-text">Dieser Artikel beruht auf meiner Livesendung vom 29. November 2026 auf Sinnfunk. Ab Dezember beschäftige ich mich mit der astralen Verblendung und der astralen Zeitqualität. Alle Sendungen findest du auf <a href="https://sinnfunk.live/" target="_blank" rel="noopener">sinnfunk.live</a> unter „Nachhören“.</p>
+    </div>
+
+    <!-- HINWEIS AUF DIE GEFÜHRTEN MEDITATIONEN – Tage und Uhrzeiten hier ändern -->
+    <div class="vj-medbox">
+      <span class="vj-medbox-eyebrow">Ab sofort auf Sinnfunk</span>
+      <p class="vj-medbox-title">Geführte Meditation in die Stille</p>
+      <div class="vj-medbox-days">
+        <span>Montag</span>
+        <span>Dienstag</span>
+        <span>Donnerstag</span>
+      </div>
+      <div class="vj-medbox-times">
+        <div class="vj-medbox-time">
+          <p class="vj-medbox-clock">7:00 Uhr</p>
+          <p class="vj-medbox-label">Live am Morgen</p>
+        </div>
+        <div class="vj-medbox-time">
+          <p class="vj-medbox-clock">21:00 Uhr</p>
+          <p class="vj-medbox-label">Wiederholung am Abend</p>
+        </div>
+      </div>
+      <p class="vj-medbox-note">Bei jeder Meditation geht es darum, gemeinsam in die Stille zu gehen – außer wenn ich durch Krankheit verhindert bin.</p>
+      <a href="https://sinnfunk.live/" class="vj-medbox-btn" target="_blank" rel="noopener">Jetzt auf sinnfunk.live hören →</a>
+    </div>
+
+    <a href="blog.html" class="vj-post-back">← Alle Blog-Artikel</a>
+
+  </article>
+
+  <!-- ══ ÜBER DIE AUTORIN ══ -->
+  <aside class="vj-author">
+    <img src="Image/verenapolzhofer.webp" alt="Verena Johanna Polzhofer">
+    <div>
+      <div class="vj-author-name">Verena Johanna Polzhofer</div>
+      <p>Autorin und Gründerin des Webradios Sinnfunk. Ich schreibe über Meditation, Energetik und eine moderne Spiritualität, die ihre Grenzen kennt.</p>
+      <div class="vj-author-links">
+        <a href="index.html#buecher">Meine Bücher</a>
+        <a href="https://sinnfunk.live/" target="_blank" rel="noopener">Sinnfunk hören</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ══ FOOTER ══ -->
+  <div id="footer-placeholder" data-component="footer"></div>
+
+  <script src="global.js"></script>
+</body>
+</html>
