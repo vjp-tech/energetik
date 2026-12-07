@@ -431,6 +431,70 @@
       .vj-medbox { padding: 38px 20px 34px; }
       .vj-medbox-times { grid-template-columns: 1fr; }
     }
+
+    /* ── BUCH-BOX (Anwesenheitsbuch) ── */
+    .vj-bookbox {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      background: var(--rose-bg);
+      border-radius: 10px;
+      padding: 32px;
+      margin: 8px 0 48px;
+    }
+    .vj-bookbox img {
+      width: 150px;
+      flex-shrink: 0;
+      border-radius: 4px;
+      box-shadow: 0 14px 34px rgba(44,43,63,0.25);
+    }
+    .vj-bookbox-eyebrow {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .vj-post .vj-bookbox-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      line-height: 1.3;
+      color: var(--purple-dark);
+      margin: 0 0 12px;
+    }
+    .vj-post .vj-bookbox-text {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink-mid);
+      margin: 0 0 20px;
+    }
+    .vj-bookbox-btn {
+      display: inline-block;
+      background: var(--purple-dark);
+      color: #ffffff;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 14px 26px;
+      border-radius: 40px;
+      transition: background 0.25s, transform 0.25s;
+    }
+    .vj-bookbox-btn:hover { background: var(--accent); color: #ffffff; transform: translateY(-2px); }
+    .vj-bookbox-note {
+      display: block;
+      font-family: var(--font-ui);
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 10px;
+    }
+    @media (max-width: 600px) {
+      .vj-bookbox { flex-direction: column; text-align: center; padding: 28px 20px; }
+      .vj-bookbox img { width: 140px; }
+    }
   </style>
 </head>
 <body>
@@ -444,7 +508,7 @@
     <h1>Eine Anamnese unserer Zeit – die Merkmale der astralen Zeitqualität</h1>
     <p class="vj-post-sub">Die astrale Zeitqualität, Teil 1</p>
     <div class="vj-post-meta">
-      <span>11 Minuten Lesezeit</span>
+      <span>10 Minuten Lesezeit</span>
     </div>
   </header>
 
@@ -456,9 +520,11 @@
   <!-- ══ ARTIKEL ══ -->
   <article class="vj-post">
 
-    <p class="vj-lead"><a href="blog-wenn-uns-die-sprache-fehlt.html" style="color:var(--accent);text-decoration:underline">Im letzten Artikel</a> habe ich angekündigt, dass ich mich in den kommenden Monaten mit der astralen Zeitqualität beschäftigen werde. Bevor ich erkläre, was die Astralebene überhaupt ist, möchte ich heute einen Schritt zurückgehen und zeigen, wie ich auf diesen Begriff gekommen bin. Denn die astrale Zeitqualität ist keine fertige Theorie. Sie ist eine Vermutung, die aus einer Reihe von Beobachtungen entstanden ist.</p>
+    <p class="vj-lead"><a href="blog-wenn-uns-die-sprache-fehlt.html" style="color:var(--accent);text-decoration:underline">Im letzten Artikel</a> habe ich angekündigt, dass ich mich in den kommenden Monaten mit der astralen Zeitqualität beschäftigen werde. Bevor ich erkläre, was die Astralebene überhaupt ist, möchte ich heute einen Schritt zurückgehen und zeigen, wie ich auf dieses Thema gekommen bin. Denn die astrale Zeitqualität ist keine fertige Theorie. Sie ist eine Vermutung, die aus einer Reihe von Beobachtungen entstanden ist.</p>
 
-    <p>Man könnte das, was ich heute mache, auch eine Anamnese nennen. Eine Anamnese ist die Erhebung der Krankengeschichte und der derzeitigen Beschwerden. Genauso habe ich mir über längere Zeit Notizen gemacht zu Dingen, die mir in der modernen Welt auffallen: die Beschwerden sozusagen. Irgendwann habe ich bemerkt, dass viele dieser Beschwerden eine Gemeinsamkeit haben: Sie sind astraler Natur.</p>
+    <p>Man könnte das, was ich heute mache, auch eine Anamnese nennen. Eine Anamnese ist die Erhebung der Krankengeschichte und der derzeitigen Beschwerden – aber ohne klar erkennbare Ursache.</p>
+
+    <p>Ich habe mir über längere Zeit Notizen gemacht zu Dingen, die mir in der modernen Welt auffallen: die Symptome sozusagen. Irgendwann habe ich bemerkt, dass viele dieser modernen Beschwerden eine Gemeinsamkeit haben: Sie sind astraler Natur.</p>
 
     <!-- LIVESENDUNG, aus der dieser Artikel stammt – Datum, Text und MP3-Adresse hier ändern -->
     <div class="vj-live">
@@ -476,31 +542,29 @@
 
     <p>Eine Anamnese ist der Zeitpunkt, an dem man noch nicht weiß, weshalb der Patient krank ist. Mehr noch: Es ist auch der Zeitpunkt, an dem ein Arzt sich fragen muss, ob er überhaupt für diesen Patienten zuständig ist.</p>
 
-    <p>Genauso geht es mir. Mit nur einem weiteren Problem: Das Astrale ist im Kern verblendend. Es erzeugt Illusionen und weckt Gefühle, die nichts mit der Wirklichkeit zu tun haben. Schon die Frage, ob wir in einer astralen Zeitqualität leben, steht deshalb auf schwankendem Boden.</p>
+    <p>Genauso geht es mir. Mit nur einem weiteren Problem: Das Astrale ist im Kern verblendend. Es erzeugt Illusionen und weckt Gefühle, die nichts mit der Wirklichkeit zu tun haben. Schon die Frage, ob wir in einer astralen Zeitqualität leben, steht deshalb auf schwankendem Boden, denn unter Umständen bilde ich mir gerade ein, Zusammenhänge zu erkennen, die es nicht gibt. Unter Umständen glaube ich, Symptome zu sehen, die es ebenfalls nicht gibt.</p>
 
     <p>Interessanterweise ist das eine gute Überleitung zur ersten Beschwerde astraler Natur: Wir streiten uns über die Wirklichkeit.</p>
 
-    <h2>Leben wir noch in der gleichen Welt?</h2>
+    <h2>1. Beschwerde: Leben wir noch in der gleichen Wirklichkeit?</h2>
 
-    <p>Es geht dabei um Menschen, die reale Ereignisse leugnen, und um jene, die Ereignisse erfinden, die es nie gegeben hat.</p>
+    <p>Es gibt mehrere Merkmale dieser nicht länger geteilten Wirklichkeit: Menschen leugnen reale Ereignisse. Vor allem rund um die Corona-Pandemie, aber auch bereits zum Ukraine-Krieg, zu 9/11 und zu vielen anderen Ereignissen gibt es mehrere Versionen der Wirklichkeit.</p>
 
-    <p>Hinzu kommt, dass unsere gemeinsame Wirklichkeit auch auf anderen Wegen verschwimmt. Es gibt Falschnachrichten, und es gibt künstliche Intelligenz, die vollkommen echt wirkende Bilder erzeugt.</p>
+    <p>Weitere Anzeichen: Falschnachrichten, KI-erzeugte Bilder und Stimmen, um reale Menschen nachzuahmen, aber auch Blasen, also Orte, an denen Menschen einseitige, für ihre Blase passende Nachrichten erhalten.</p>
 
-    <p>Ich helfe immer wieder Senioren bei Fragen rund um Smartphone und Tablet und muss sie inzwischen darauf vorbereiten, dass Betrüger mithilfe von KI kompetenter werden, etwa mit gefälschten Stimmen am Telefon oder mit erzeugten Bildern. Es ist also nicht nur so, dass wir uns zwischenmenschlich über die Wirklichkeit streiten: Es entstehen auch Produkte, die die Grenzen der geteilten Wirklichkeit selbst auflösen. Das ist zutiefst astral.</p>
+    <p>Wir kommen immer stärker in ein Zeitalter, in dem man sich fragen muss: Ist das wirklich, was ich gerade erlebe und erfahre? Diese Unsicherheit der Wirklichkeit ist bemerkenswert astral in ihrer Natur, da auf der Astralebene jeder seine eigene Wirklichkeit erhält.</p>
 
-    <h2>Digitale Süchte</h2>
+    <h2>2. Beschwerde: Zunahme von Süchten</h2>
 
     <p>Ein weiteres astrales Merkmal unserer Zeit betrifft Süchte, vor allem die digitalen. Süchte sind nichts Modernes. Seit es Bier und Zucker gibt, seit wir überhaupt Dinge herstellen können, die angenehm und lustvoll sind, gibt es auch die Abhängigkeit davon.</p>
 
-    <p>Auffällig ist aber, wie viele Menschen heute über Süchte die Gegenwart meiden, ihren Körper, ihr Leben, ihre Gefühle. Wie viele von uns sehr viel Zeit auf Facebook, Instagram oder YouTube verbringen, obwohl wir längst selbst merken, dass es uns nicht guttut. Denn darin liegt für mich das Merkmal einer Sucht: Man erkennt, dass einem etwas nicht guttut, und kann trotzdem nicht aufhören. Wer einfach nur im Internet ist, ist deshalb noch nicht internetsüchtig.</p>
+    <p>Auffällig ist aber, wie viele Menschen heute über Süchte die Gegenwart meiden: ihren Körper, ihr Leben, ihre Gefühle. Wie viele von uns sehr viel Zeit auf Facebook, Instagram oder YouTube verbringen, obwohl wir längst selbst merken, dass es uns nicht guttut. Denn darin liegt für mich das Merkmal einer Sucht: Man erkennt, dass einem etwas nicht guttut, und kann trotzdem nicht aufhören.</p>
 
-    <p>Das Internet selbst ist ein sehr astraler Ort. Ihm werde ich eine eigene Sendung und einen eigenen Artikel widmen, denn die Welt vor dem Internet war eindeutig anders als die Welt heute.</p>
+    <p>Das Internet ist außerordentlich interessant, denn es ist selbst ein sehr astraler Ort. Ihm werde ich eine eigene Sendung und einen eigenen Artikel widmen, denn die Welt vor dem Internet war eindeutig anders als die Welt heute. Und eine Vermutung von mir ist, dass das Internet eine Mitschuld an der Verstärkung astraler Qualitäten im derzeitigen Menschsein trägt.</p>
 
-    <p>Ich bin alt genug, um mich an die zwei großen Veränderungsmomente zu erinnern: die Einführung des Smartphones vor knapp zwanzig Jahren und die Pandemie, die viele Menschen ins Homeoffice und in den digitalen Raum gedrängt hat. Damals sind viele reale Orte weggefallen, an denen man sich traf. Doch genau diese Orte braucht es für energetische Verbindungen. Dass man allein über das Internet eine echte energetische Verbindung aufbauen kann, bezweifle ich.</p>
+    <h2>3. Beschwerde: Die fehlende Anwesenheit</h2>
 
-    <h2>Die fehlende Anwesenheit</h2>
-
-    <p>Damit sind wir beim dritten astralen Merkmal, das mir vor allem durch meine Arbeit mit der Schweigemeditation auffällt. Immer mehr Menschen fällt es schwer, einfach nur mit sich selbst zu sitzen und in ihrem Körper anwesend zu sein. Nicht in einer Fantasiewelt, nicht im Tun, nicht im Tagträumen, nicht auf höheren Ebenen, sondern schlicht im physischen Körper. Selbst jenen, die das ausdrücklich möchten, gelingt es oft nur mit Mühe.</p>
+    <p>Damit sind wir beim dritten astralen Merkmal, das mir vor allem durch meine Arbeit mit der Schweigemeditation auffällt. Immer mehr Menschen fällt es schwer, einfach nur mit sich selbst zu sitzen und in ihrem Körper anwesend zu sein. Nicht in einer Fantasiewelt, nicht im Tun, nicht auf höheren Ebenen, sondern schlicht den eigenen Körper wahrzunehmen. Selbst jenen, die das ausdrücklich möchten, gelingt es oft nur mit Mühe.</p>
 
     <p>Das ist ein größeres Problem, als es zunächst scheint. Der physische Körper wird in der Energetik gern stiefmütterlich behandelt, als wäre er nur eine Hülle für Seele und Energiekörper. Doch er ist deine Verankerung in der Welt und in der Gegenwart. Durch ihn erkennst du, wo du beginnst und wo du endest. Und er ist die Grundlage für die energetische Verbundenheit mit anderen Menschen, mit der Natur und mit Tieren.</p>
 
@@ -508,35 +572,74 @@
       <img src="Image/zeitqual02.webp" alt="Aufgetürmte, schimmernde Steine im Gleichgewicht, umspült von Wellen">
     </figure>
 
-    <p>Mit Verbundenheit meine ich nicht Liebe. Ich meine das Gefühl, Teil von etwas zu sein, ohne dass es dafür Worte oder Gefühle bräuchte: Wir gehören zusammen. Oder eine Resonanz, die du im Wald spürst. Über solche Verbindungen kannst du Energie abgeben und aufnehmen. Du kannst Schwere, Sorgen und Unruhe an die Natur abgeben, und die Natur kann dich nähren. Fehlt diese Verbundenheit, fehlt auch diese Möglichkeit des Loslassens. Man steckt fest und muss andere Wege finden. Es ist ein wenig, als fehlten einem Arme und Beine. Man kann trotzdem kreativ sein, reisen, arbeiten, aber alles kostet mehr Kraft, und man muss ständig nach Umwegen suchen.</p>
+    <p>Fehlende Anwesenheit kann astraler oder mentaler Natur sein. Mental heißt, du bist sehr stark im Denken. Astral heißt, du bist im Fühlen, im Begehren, im Visualisieren, in der Vorstellungskraft.</p>
 
-    <p>Fehlende Anwesenheit kann astraler oder mentaler Natur sein. Mental heißt, du bist sehr stark im Denken. Astral heißt, du bist im Fühlen, im Begehren, im Visualisieren, in der Vorstellungskraft. Den Unterschied kannst du selbst beobachten. Setz dich irgendwo hin, ohne Musik und ohne andere Ablenkung. Du musst nicht meditieren, du brauchst keine Atemtechnik, du kannst ruhig aus dem Fenster schauen. Nimm einfach wahr, was du hörst, riechst und siehst und was dein Körper spürt, vielleicht weil der Sessel etwas unbequem ist. Das ist Anwesenheit. Und dann beobachte, was geschieht, wenn du ins Denken gerätst oder dir ausmalst, wie dein Tag morgen aussehen könnte. Energetisch sind das verschiedene Zustände. Einmal liegt das Zentrum deiner Aufmerksamkeit im physischen Körper, einmal im Mental- und einmal im Astralkörper. Wohin deine Aufmerksamkeit geht, dorthin fließt deine Energie. Wer viel denkt, stärkt das Denken. Wer viel tagträumt, stärkt das Tagträumen, bis es immer intensiver wird.</p>
+    <p>Den Unterschied zwischen Anwesenheit und Nichtanwesenheit kannst du leicht erkennen:</p>
 
-    <h2>Die wachsende Fantasiewelt</h2>
+    <ol class="vj-list">
+      <li>Setz dich irgendwo hin, ohne Musik und ohne andere Ablenkung.</li>
+      <li>Du musst nicht meditieren, du brauchst keine Atemtechnik, du kannst ruhig aus dem Fenster schauen.</li>
+      <li>Nimm einfach wahr, was du hörst, riechst und siehst und was dein Körper spürt, vielleicht weil der Sessel etwas unbequem ist. Das ist Anwesenheit.</li>
+      <li>Und dann beobachte, was geschieht, wenn du ins Denken gerätst oder dir ausmalst, wie dein Tag morgen aussehen könnte.</li>
+    </ol>
 
-    <p>Genau das zeigt sich im vierten Merkmal: Die Fantasiewelt nimmt zu. Ein Beispiel ist das sogenannte maladaptive Tagträumen, ein exzessives Tagträumen, das einen von der Wirklichkeit wegholt und das manche Betroffene selbst als Sucht beschreiben.</p>
+    <p>Energetisch sind das verschiedene Zustände. Einmal liegt das Zentrum deiner Aufmerksamkeit im physischen Körper, einmal im Mental- und einmal im Astralkörper. Wohin deine Aufmerksamkeit geht, dorthin fließt deine Energie. Wer viel denkt, stärkt das Denken. Wer viel tagträumt, stärkt das Tagträumen, bis es immer intensiver wird.</p>
+
+    <p>Wenn dich das Thema Anwesenheit aus energetischer Sicht interessiert, kannst du mehr dazu in <a href="anwesenheit.html#buch-meditation" style="color:var(--accent);text-decoration:underline">meinem Buch</a> lesen.</p>
+
+    <!-- BUCH-BOX: Anwesenheitsbuch -->
+    <div class="vj-bookbox">
+      <img src="Image/Anwesenheitsbuch-Cover.webp" alt="Buchcover: Wie du mit Anwesenheit deine energetische Gesundheit stärkst">
+      <div>
+        <span class="vj-bookbox-eyebrow">Buch</span>
+        <p class="vj-bookbox-title">Wie du mit Anwesenheit, Aufmerksamkeit, Konzentration und Achtsamkeit deine energetische Gesundheit stärkst</p>
+        <p class="vj-bookbox-text">Ständig müde, abwesend und unkonzentriert? Dieser Ratgeber zeigt dir, wie du deinen Energiehaushalt durch deine Anwesenheit und mithilfe deiner Konzentration und Aufmerksamkeit verbessern kannst.</p>
+        <a href="https://www.amazon.de/dp/B0FPG98XW2" class="vj-bookbox-btn" target="_blank" rel="noopener">Buch auf Amazon ansehen →</a>
+        <span class="vj-bookbox-note">↗ Externer Link zu amazon.de</span>
+      </div>
+    </div>
+
+    <h2>4. Beschwerde: Die wachsende Fantasiewelt</h2>
+
+    <p>Ein weiteres astrales Merkmal unserer Zeit: Die Fantasiewelt nimmt zu. Ein Beispiel ist das sogenannte maladaptive Tagträumen, ein exzessives Tagträumen, das einen von der Wirklichkeit wegholt und das manche Betroffene selbst als Sucht beschreiben.</p>
 
     <p>Zugenommen hat aber auch der Glaube, Engel und Geistwesen wahrnehmen und mit ihnen sprechen zu können. Als Energetikerin und Esoterikerin stimme ich der Grundannahme durchaus zu, dass es nichtphysische, intelligente Wesen gibt. Doch die Astralebene kann leicht verführen und einem vorgaukeln, man kommuniziere mit dem Erzengel Gabriel, wenn man eigentlich nur mit seiner eigenen Vorstellungskraft spricht.</p>
 
-    <p>Zur Fantasiewelt gehört auch das Gefühl, ein ganz besonderer Mensch zu sein, auserkoren zu sein, die Menschheit zu retten, oder genau zu wissen, wie man die Welt verändert. Versteh mich nicht falsch: Sich Sorgen um die Welt zu machen und zu überlegen, was man besser machen könnte, ist ein gesunder Ausdruck eines Menschen, der Teil seiner Gemeinschaft ist. Astral wird es, wenn eine besondere Intensität hinzukommt. Auch bei mir merke ich das manchmal. Ich habe Ideen, die ich für durchaus umsetzbar halte, und doch fehlt mir dann das Erdende, der nüchterne Blick darauf, wie andere Menschen auf diese Ideen reagieren. Das Astrale verstärkt immer das, was man begehrt. Die inneren Bilder werden farbiger und klarer, die Selbstkritik verstummt, und man kann nicht mehr innehalten und sich fragen: Ist das gesund, was ich gerade tue? Tut mir dieses Wesen, mit dem ich spreche, überhaupt gut?</p>
+    <p>Zur Fantasiewelt gehört auch das Gefühl, ein ganz besonderer Mensch zu sein, auserkoren zu sein, die Menschheit zu retten, oder genau zu wissen, wie man die Welt verändert. Versteh mich nicht falsch: Sich Sorgen um die Welt zu machen und zu überlegen, was man besser machen könnte, ist ein gesunder Ausdruck eines Menschen, der Teil seiner Gemeinschaft ist.</p>
 
-    <h2>Wissen ohne Arbeit</h2>
+    <p>Astral wird es, wenn eine besondere Intensität hinzukommt. Auch bei mir merke ich das manchmal. Ich habe Ideen, die ich für durchaus umsetzbar halte, und doch fehlt mir dann das Erdende, der nüchterne Blick darauf, wie andere Menschen auf diese Ideen reagieren.</p>
 
-    <p>Eng damit verbunden ist ein fünftes Merkmal: der Glaube, Wissen zu besitzen, das man sich nie erarbeitet hat. Zurzeit scheint es überall Russlandexperten zu geben, die kein Russisch sprechen, nie in Russland gelebt oder studiert und sich nie eingehend mit der russischen Gesellschaft beschäftigt haben. Ich glaube, jeder von uns ist schon in diese Falle getappt und hat ein Fachwissen vorgegeben, das er bei ehrlicher Betrachtung nicht hatte. Man fühlt sich in ein Thema hinein oder überträgt Beobachtungen aus einem Land auf ein anderes. Das ist mental, aber auch sehr astral. Denn das Astrale schenkt einem eine Gefühlssicherheit, eine Bestimmtheit, die sich wie Wissen anfühlt.</p>
+    <p>Das Astrale verstärkt immer das, was man begehrt. Die inneren Bilder werden farbiger und klarer, die Selbstkritik verstummt, und man kann nicht mehr innehalten und sich fragen: Ist das gesund, was ich gerade tue? Tut mir dieses Wesen, mit dem ich spreche, überhaupt gut? Wollen andere Menschen überhaupt, was ich ihnen anbiete?</p>
 
-    <p>Deshalb wäre ich zurzeit auch mit der Intuition sehr vorsichtig. Sie kann richtig liegen. In einer astralen Zeit kann sie aber auch sehr verführen. Ob man sich irrt, zeigt sich letztlich an der physischen Wirklichkeit, sofern man sie noch sehen kann.</p>
+    <h2>5. Beschwerde: Wissen ohne Arbeit</h2>
 
-    <p>Ein Beispiel kennen viele aus eigener Erfahrung. Wenn du verliebt bist, siehst du den anderen Menschen nicht vollständig. Manches blendest du aus, anderes übertreibst du. Weisen dich deine besten Freunde darauf hin, dass das vielleicht doch nicht dein Prinz oder die Königin deines Herzens ist, hörst du sie und hörst sie doch nicht. Drei oder fünf Jahre später fragst du dich, warum du Menschen, die dir über Jahre bewiesen haben, dass sie auf deiner Seite stehen, nicht zuhören konntest. Wo das Astrale mitspielt, werden die physischen Sinneseindrücke schwächer. Man schwebt wie auf Wolken und ist zugleich felsenfest von der Richtigkeit seines Handelns überzeugt. Dieser Verbindung von Gefühl und Verblendung werde ich eine eigene Sendung widmen, auch der Frage, warum ich kein Freund der sogenannten Liebesenergie bin.</p>
+    <p>Eng mit der verstärkten Fantasiewelt ist das fünfte astrale Symptom unserer Zeit verbunden: der Glaube, Wissen zu besitzen, das man sich nie erarbeitet hat.</p>
 
-    <h2>Schwindende Durchhaltekraft</h2>
+    <p>Zurzeit scheint es überall Russlandexperten zu geben, die kein Russisch sprechen, nie in Russland gelebt oder studiert und sich nie eingehend mit der russischen Gesellschaft beschäftigt haben.</p>
 
-    <p>Ein sechstes Merkmal beobachte ich an mir selbst und, wie ich glaube, auch an vielen anderen: Die Fähigkeit, Unwohlsein auszuhalten, um über Jahre an einem schwierigen Ziel dranzubleiben, nimmt ab. Das hat sicher auch mit dem Alter zu tun. Doch es ist auch astraler Natur. Denn die Astralebene gibt dir sofort, was du begehrst. Du willst eine Göttin sein? In der Vorstellung bist du es sofort. Du willst die Wälder retten? Auf der Astralebene ist es schon geschehen. Ihr Zweck ist es, dich beim Verwirklichen deiner Ziele zu unterstützen, und dafür ist es hilfreich, wenn es keine Selbstkritik gibt und dir immer vermittelt wird: Natürlich schaffst du das. Je länger man sich auf dieser Ebene aufhält, desto schwerer fällt es, das Nichterfüllen der eigenen Wünsche auszuhalten.</p>
+    <p>Ich glaube, jeder von uns ist schon in diese Falle getappt und hat ein Fachwissen vorgegeben, das er bei ehrlicher Betrachtung nicht hatte. Man fühlt sich in ein Thema hinein oder überträgt Beobachtungen von einem Bereich auf einen anderen. Das ist menschlich. Doch das Astrale schenkt einem eine Gefühlssicherheit, eine Bestimmtheit, die sich wie Wissen anfühlt.</p>
 
-    <h2>Wenn Grenzen und Gemeinschaft verschwimmen</h2>
+    <p>Deshalb wäre ich zurzeit auch mit der Intuition sehr vorsichtig. Sie kann richtig liegen. In einer astralen Zeit kann sie aber auch schnell verführen.</p>
 
-    <p>Das siebte Merkmal führt zur fehlenden Anwesenheit zurück, denn es ist ihre Folge: Die Ich-Grenzen lösen sich auf, und zugleich gibt es weniger Gemeinschaft. Stell dir vor, du triffst eine gute Freundin im Kaffeehaus. Ihr plaudert, aber sie scrollt ständig auf ihrem Smartphone. Oder sie schaut dich an, doch an ihren Augen siehst du, dass sie nicht da ist. Das erschwert nicht nur das Gespräch, sondern auch, dass zwischen euch Energie fließen kann. Du musst nicht rund um die Uhr in deinem Körper anwesend sein. Aber du brauchst die Fähigkeit, immer wieder anwesend zu sein, um zu wissen, wo du endest, und um mit anderen wirklich in Beziehung zu treten.</p>
+    <p>Auch über die Gefahr der Intuition werde ich eine eigene Sendung machen, da zurzeit sehr viele spirituelle Lehrer die Idee vermitteln, die eigene Intuition wäre immer richtig.</p>
 
-    <p>Frag dich deshalb ruhig einmal: Wie viele Beziehungen habe ich noch, in denen eine echte Verbundenheit besteht? Menschen, bei denen ich spüre, das ist kein Fremder für mich, ohne dass es mit Gefühlen, mit Sexualität oder mit einer gemeinsamen religiösen Ausrichtung zu tun hat? Bei denen es sich körperlich anders anfühlt, wenn sie im Raum sind, als wenn sie fehlen? Das Astrale zieht dich auf eine Ebene, die wunderschön ist, die dir alles gibt, was du begehrst, und auf der du am Ende sehr allein bist. Diese Einsamkeit ist ein weiteres Merkmal unserer Zeit.</p>
+    <h2>6. Beschwerde: Schwindende Durchhaltekraft</h2>
+
+    <p>Ein sechstes Merkmal beobachte ich an mir selbst und, wie ich glaube, auch an vielen anderen: Die Fähigkeit, Unwohlsein auszuhalten, um über Jahre an einem schwierigen Ziel dranzubleiben, nimmt ab.</p>
+
+    <p>Das hat sicher auch mit meinem Alter zu tun. Doch es ist auch astraler Natur. Denn die Astralebene gibt dir sofort, was du begehrst. Du willst eine Göttin sein? In der Vorstellung bist du es sofort. Du willst die Wälder retten? Auf der Astralebene ist es schon geschehen.</p>
+
+    <p>Der Zweck der Astralebene ist es, dich beim Verwirklichen deiner Ziele zu unterstützen, und dafür ist es hilfreich, wenn es keine Selbstkritik gibt und dir immer vermittelt wird: Natürlich schaffst du das. Je länger man sich auf dieser Ebene aufhält, desto schwerer fällt es, das Nichterfüllen der eigenen Wünsche auszuhalten.</p>
+
+    <h2>7. Beschwerde: Wenn Grenzen und Gemeinschaft verschwimmen</h2>
+
+    <p>Das siebte Merkmal führt zur fehlenden Anwesenheit zurück, denn es ist ihre Folge: Die Ich-Grenzen lösen sich auf, und zugleich gibt es weniger Gemeinschaft.</p>
+
+    <p>Stell dir vor, du triffst eine gute Freundin im Kaffeehaus. Ihr plaudert, aber sie scrollt ständig auf ihrem Smartphone. Oder sie schaut dich an, doch an ihren Augen siehst du, dass sie nicht da ist. Das erschwert nicht nur das Gespräch, sondern auch, dass zwischen euch Energie fließen kann. Du musst nicht rund um die Uhr in deinem Körper anwesend sein. Aber du brauchst die Fähigkeit, immer wieder anwesend zu sein, um zu wissen, wo du endest, und um mit anderen wirklich in Beziehung zu treten.</p>
+
+    <p>Frag dich deshalb ruhig einmal: Wie viele Beziehungen habe ich noch, in denen eine echte Verbundenheit besteht? Menschen, bei denen ich spüre, das ist kein Fremder für mich, ohne dass es mit Gefühlen, mit Sexualität oder mit einer gemeinsamen religiösen Ausrichtung zu tun hat? Bei denen es sich körperlich anders anfühlt, wenn sie im Raum sind, als wenn sie fehlen?</p>
+
+    <p>Das Astrale zieht dich auf eine Ebene, die wunderschön ist, die dir alles gibt, was du begehrst, und auf der du am Ende sehr allein bist. Diese Einsamkeit ist ein weiteres Merkmal unserer Zeit.</p>
 
     <figure class="vj-figure">
       <img src="Image/zeitqual03.webp" alt="Glasartige Steine im Gleichgewicht auf einer Schale mit konzentrischen Kreisen">
@@ -544,9 +647,13 @@
 
     <h2>Ursache oder Wirkung?</h2>
 
-    <p>Für all diese Merkmale gibt es natürlich auch andere Gründe, und noch ist mir nicht klar, wie sie zusammenhängen. Die Einsamkeit etwa ist ein kollektives Problem der westlichen Welt. Vielleicht fliehen wir ihretwegen in die innere Welt, in Süchte, ins Denken oder in die Fantasie, weil unser Umfeld keine Verbundenheit mehr zulässt. Hat also das Astrale die Einsamkeit verstärkt, oder ist es ihr Produkt?</p>
+    <p>Für all diese Beschwerden gibt es natürlich auch andere Ursachen. Die Einsamkeit etwa ist ein kollektives Problem der westlichen Welt. Vielleicht fliehen wir ihretwegen in die innere Welt, in Süchte, ins Denken oder in die Fantasie, weil unser Umfeld keine Verbundenheit mehr zulässt. Hat also das Astrale die Einsamkeit verstärkt oder ist es ihr Produkt?</p>
 
-    <p>Ein Beispiel macht diese Frage greifbar. Jemand erzählte mir kürzlich, seit der Pandemie würden auffallend viele Menschen in heilende Berufe strömen, ohne die Grundlagen oder nachweisbare Erfolge mitzubringen. Natürlich muss man diesen Beruf wie jeden anderen erlernen, und niemand löst am ersten Tag eine energetische Blockade. Ist das nun astral, der plötzliche Glaube, ein Heiler zu sein? Oder ist es ein verständlicher Drang in einer Arbeitswelt, in der viele Berufe wegfallen und es an vielen Arbeitsplätzen immer brutaler zugeht, sodass man sich in eine Selbstständigkeit rettet, in der es menschlicher und würdevoller zugeht? Wahrscheinlich ist es beides. Meine Vermutung ist, dass das Astrale Entwicklungen verstärkt und beschleunigt, die es auch ohne es gegeben hätte. Bei manchen habe ich sogar den Verdacht, dass es sie ohne diese Zeitqualität gar nicht gäbe. Diesen Fragen werde ich in den kommenden Artikeln nachgehen.</p>
+    <p>Ein Beispiel macht diese Frage greifbar. Jemand erzählte mir kürzlich, seit der Pandemie würden auffallend viele Menschen in heilende Berufe strömen, ohne die Grundlagen oder nachweisbare Erfolge mitzubringen. Natürlich muss man diesen Beruf wie jeden anderen erlernen, und niemand löst am ersten Tag eine energetische Blockade.</p>
+
+    <p>Ist das nun astral, der plötzliche Glaube, ein Heiler zu sein? Oder ist es ein verständlicher Drang in einer Arbeitswelt, in der viele Berufe wegfallen und es an vielen Arbeitsplätzen immer brutaler zugeht, sodass man sich in eine Selbstständigkeit rettet, in der es sich menschlicher und würdevoller leben lässt?</p>
+
+    <p>Wahrscheinlich ist es beides. Meine Vermutung ist, dass das Astrale Entwicklungen verstärkt und beschleunigt, die es auch ohne die sozialen Kräfte und die Veränderungen unserer Gesellschaft gegeben hätte. Bei manchen Beschwerden habe ich aber den Verdacht, dass es sie ohne diese Zeitqualität gar nicht gäbe. Diesen Fragen werde ich in den kommenden Livesendungen auf Sinnfunk nachgehen.</p>
 
     <!-- HINWEIS AUF SINNFUNK -->
     <div class="vj-takeaway">
